@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aunty Saunta's Intellectual Development (ASID) - Advanced early learning facility for children 2.5-6 years in Wollongong. Evidence-based curriculum, accelerated intellectual development, and proven retention methods.">
+  <meta name="keywords" content="early learning, Wollongong, preschool, intellectual development, advanced curriculum, child development, ASID">
+  <meta name="author" content="Aunty Saunta's Intellectual Development">
+  <meta name="robots" content="index, follow">
+  <title>Aunty Saunta's Intellectual Development | Advanced Early Learning</title>
+  <script type='text/javascript' src='https://c1xdjeqd660bamf5.canvacode.com/fY4Vkta4RlNvG_nCzwrC8ouxYjGww8xuZ1uZ78zLZobKvyMDUolA3lQ1QLMbw7TJRYMok7jZEdaEV0lHf-0dfzlfnrtQX2mm5ByrtIZVx-woGJAWkl9gC7UAlifnSLl2oTVlcnDxrTxUQ_PmBtcS_j3o_WG6hfZzQ6zQ6MczmEsEFtnGZxBruo-gzxG2DhCog45ZloT4hOWOXPEki9CeDqkuz75g-qKLmsNZPvgjLk5tkriYSYcF0Dn3hTHLFGlYLc0x5jDO_luvztiLQAXg2KBfAje_hPkGO2Fz-Li8DM1lFMNtd3WlzqnWD779LH6kq2S_APVt-O7XTdEBqss6OuKmn95ZgdhIoxiDBIC2tNVjVPz3YdPYKIYht2hluDKrnJWrl4i0ySgOGOYm5QP780ZULpMPevtR6pgpX_iLR0pYXYLEYz2v9eG6ZkyJpCaScXF9CuYQCF_zJI5_35q3OrqPNV8CMvN24XmkhlKmWgFNSyYoLhw7uhPolis_B3nEDG2UqcNn7jj-MFjpsofLslm2t35ZuJW9U15Z7P1oI-UcxaBOPUe_A7ETZtGdD3NSQLEqv0Gg5vg6cgJZ23MnSeusWcamKKdfv3NSkrk'></script><script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body, #app {
+      height: 100%;
+      width: 100%;
+    }
+
+    body {
+      font-family: 'Poppins', 'Segoe UI', sans-serif;
+      background: #0a0e27;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Animated Background */
+    .animated-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(-45deg, #1a1f4d, #2d1f4d, #1a2d4d, #2d2d1f);
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
+      z-index: 0;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Floating shapes */
+    .shape {
+      position: absolute;
+      opacity: 0.1;
+      mix-blend-mode: screen;
+      filter: blur(1px);
+    }
+
+    .shape-1 {
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, #00d4ff, transparent);
+      border-radius: 50%;
+      top: 10%;
+      left: 5%;
+      animation: float 20s ease-in-out infinite;
+    }
+
+    .shape-2 {
+      width: 250px;
+      height: 250px;
+      background: radial-gradient(circle, #ff00ff, transparent);
+      border-radius: 50%;
+      top: 60%;
+      right: 10%;
+      animation: float 25s ease-in-out infinite reverse;
+    }
+
+    .shape-3 {
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, #00ff88, transparent);
+      border-radius: 50%;
+      bottom: 20%;
+      left: 40%;
+      animation: float 30s ease-in-out infinite;
+    }
+
+    .shape-4 {
+      width: 350px;
+      height: 350px;
+      background: radial-gradient(circle, #ff6b00, transparent);
+      border-radius: 50%;
+      top: 20%;
+      right: 20%;
+      animation: float 22s ease-in-out infinite reverse;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) translateX(0px); }
+      25% { transform: translateY(-30px) translateX(30px); }
+      50% { transform: translateY(-60px) translateX(0px); }
+      75% { transform: translateY(-30px) translateX(-30px); }
+    }
+
+    .content-wrapper {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      overflow-y: auto;
+    }
+
+    /* Glassmorphism cards */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 2.5rem;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    }
+
+    .glass-card:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.25);
+      transform: translateY(-12px);
+      box-shadow: 0 15px 50px 0 rgba(31, 38, 135, 0.5);
+    }
+
+    /* Animated gradients */
+    .gradient-text {
+      background: linear-gradient(135deg, #00d4ff 0%, #00ff88 25%, #ff6b00 50%, #ff00ff 75%, #00d4ff 100%);
+      background-size: 300% 300%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: textGradient 8s ease infinite;
+    }
+
+    @keyframes textGradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Glowing buttons */
+    .glow-button {
+      position: relative;
+      padding: 1rem 2.5rem;
+      font-weight: 700;
+      font-size: 1rem;
+      border: 2px solid #00d4ff;
+      background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(255, 107, 0, 0.1));
+      color: #00d4ff;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.4s ease;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: 0 0 20px rgba(0, 212, 255, 0.3), inset 0 0 20px rgba(0, 212, 255, 0.1);
+      overflow: hidden;
+    }
+
+    .glow-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transition: left 0.6s ease;
+      pointer-events: none;
+    }
+
+    .glow-button:hover {
+      border-color: #00ff88;
+      background: linear-gradient(135deg, rgba(0, 255, 136, 0.2), rgba(255, 107, 0, 0.2));
+      box-shadow: 0 0 40px rgba(0, 255, 136, 0.5), inset 0 0 20px rgba(0, 255, 136, 0.2);
+      transform: translateY(-3px);
+    }
+
+    .glow-button:hover::before {
+      left: 100%;
+    }
+
+    .glow-button:active {
+      transform: translateY(-1px);
+    }
+
+    .glow-button-alt {
+      background: linear-gradient(135deg, #ff6b00, #ff00ff);
+      color: white;
+      border: none;
+      box-shadow: 0 0 30px rgba(255, 107, 0, 0.4);
+    }
+
+    .glow-button-alt:hover {
+      box-shadow: 0 0 50px rgba(255, 107, 0, 0.7), 0 15px 40px rgba(255, 107, 0, 0.3);
+    }
+
+    /* Section styling */
+    section {
+      padding: 6rem 2rem;
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .section-title {
+      font-size: 3.5rem;
+      font-weight: 900;
+      margin-bottom: 1.5rem;
+      letter-spacing: -1px;
+      line-height: 1.1;
+    }
+
+    .section-subtitle {
+      font-size: 1.2rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 3rem;
+      max-width: 600px;
+      line-height: 1.8;
+    }
+
+    /* Animation delays */
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-in {
+      animation: slideInUp 0.8s ease-out;
+    }
+
+    .animate-delay-1 { animation-delay: 0.1s; }
+    .animate-delay-2 { animation-delay: 0.2s; }
+    .animate-delay-3 { animation-delay: 0.3s; }
+
+    /* Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.5rem;
+      margin-top: 2rem;
+    }
+
+    /* Feature items */
+    .feature-item {
+      text-align: center;
+    }
+
+    .feature-icon {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+      display: block;
+      animation: bounce 2s ease-in-out infinite;
+    }
+
+    .feature-item:nth-child(2) .feature-icon { animation-delay: 0.2s; }
+    .feature-item:nth-child(3) .feature-icon { animation-delay: 0.4s; }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    .feature-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #00d4ff;
+    }
+
+    .feature-text {
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.7;
+    }
+
+    /* Neon text effect */
+    .neon-text {
+      color: #00ff88;
+      text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88, 0 0 30px #00d4ff;
+      font-weight: 900;
+    }
+
+    /* Hero specific */
+    .hero-section {
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+
+    .hero-content h1 {
+      font-size: 4.5rem;
+      font-weight: 900;
+      margin-bottom: 1.5rem;
+      line-height: 1.1;
+      letter-spacing: -2px;
+    }
+
+    .hero-content p {
+      font-size: 1.3rem;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 2.5rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.8;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      section {
+        padding: 3rem 1.5rem;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .button-group {
+        flex-direction: column;
+      }
+
+      .glow-button {
+        width: 100%;
+      }
+    }
+
+    /* Benefit boxes */
+    .benefit-box {
+      background: rgba(0, 212, 255, 0.08);
+      border-left: 4px solid #00ff88;
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 1.5rem 0;
+      transition: all 0.3s ease;
+    }
+
+    .benefit-box:hover {
+      background: rgba(0, 212, 255, 0.15);
+      border-left-color: #ff6b00;
+      transform: translateX(10px);
+    }
+
+    .benefit-box h4 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #00ff88;
+      margin-bottom: 0.75rem;
+    }
+
+    .benefit-box p {
+      color: rgba(255, 255, 255, 0.75);
+      line-height: 1.7;
+    }
+
+    /* Contact section */
+    .contact-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+
+    .contact-item {
+      text-align: center;
+    }
+
+    .contact-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-label {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.6);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-value {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #00d4ff;
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 3rem 2rem;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    footer p {
+      margin: 0.5rem 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="animated-bg">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+  </div>
+
+  <div id="app" class="content-wrapper">
+
+    <!-- Hero Section -->
+    <section class="hero-section animate-in" id="hero">
+      <div class="section-container">
+        <div class="hero-content">
+          <h1 class="gradient-text">Advanced Learning Unleashed</h1>
+          <p>Your child's intellectual potential deserves an environment designed for brilliance. ASID combines evidence-based advanced curriculum with genuine care to create learners who don't just keep up—they surge ahead.</p>
+          
+          <div class="button-group">
+            <button class="glow-button animate-in animate-delay-1" onclick="scrollToSection('curriculum')">Explore ASID</button>
+            <button class="glow-button glow-button-alt animate-in animate-delay-2" onclick="scrollToSection('contact')">Book Discovery Visit</button>
+          </div>
+
+          <div class="glass-card animate-in animate-delay-3" style="margin-top: 2rem; max-width: 500px; margin-left: auto; margin-right: auto; text-align: left;">
+            <p style="font-size: 0.95rem; color: rgba(255, 255, 255, 0.85); line-height: 1.8;">
+              <span class="neon-text">Ages 2.5–6</span> • Advanced Curriculum • Proven Results • Authentic Care
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Advanced Curriculum -->
+    <section id="curriculum">
+      <div class="section-container">
+        <h2 class="section-title gradient-text">Why Advanced Curriculum Matters</h2>
+        <p class="section-subtitle">Ages 2-6 are when neural pathways form at their fastest. Advanced methods unlock comprehension that sticks for life.</p>
+
+        <div class="grid-3">
+          <div class="glass-card animate-in animate-delay-1">
+            <span class="feature-icon">🧬</span>
+            <h3 class="feature-title">Brain Science</h3>
+            <p class="feature-text">The brain is 90% formed by age 6. Advanced curriculum capitalizes on neuroplasticity to create deeper, lasting neural connections.</p>
+          </div>
+
+          <div class="glass-card animate-in animate-delay-2">
+            <span class="feature-icon">💡</span>
+            <h3 class="feature-title">Beyond Standard</h3>
+            <p class="feature-text">Standard programs focus on play. ASID integrates problem-solving, multi-sensory learning, and higher-order thinking—joyfully, never pressured.</p>
+          </div>
+
+          <div class="glass-card animate-in animate-delay-3">
+            <span class="feature-icon">🎯</span>
+            <h3 class="feature-title">Real Comprehension</h3>
+            <p class="feature-text">Children develop genuine understanding through exploration, dialogue, and problem-solving. Knowledge becomes internalized, not forgotten.</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+          <div class="animate-in animate-delay-1">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 1.5rem; color: #00d4ff;">Standard Approach</h3>
+            <ul style="list-style: none; space-y: 1rem;">
+              <li style="margin-bottom: 1rem; color: rgba(255, 255, 255, 0.7);">✓ Basic shapes and colors</li>
+              <li style="margin-bottom: 1rem; color: rgba(255, 255, 255, 0.7);">✓ Rote counting (1-10)</li>
+              <li style="margin-bottom: 1rem; color: rgba(255, 255, 255, 0.7);">✓ Simple play activities</li>
+              <li style="margin-bottom: 1rem; color: rgba(255, 255, 255, 0.7);">✓ Limited phonetic work</li>
+            </ul>
+          </div>
+
+          <div class="animate-in animate-delay-2">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 1.5rem; color: #00ff88;">Advanced ASID Method</h3>
+            <ul style="list-style: none;">
+              <li style="margin-bottom: 1rem; color: #00ff88; font-weight: 600;">⭐ Geometric reasoning & spatial thinking</li>
+              <li style="margin-bottom: 1rem; color: #00ff88; font-weight: 600;">⭐ Number concepts to 100+ with operations</li>
+              <li style="margin-bottom: 1rem; color: #00ff88; font-weight: 600;">⭐ Problem-solving through purposeful play</li>
+              <li style="margin-bottom: 1rem; color: #00ff88; font-weight: 600;">⭐ Phonemic awareness & early reading</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching Methods -->
+    <section id="methods">
+      <div class="section-container">
+        <h2 class="section-title gradient-text">How Advanced Methods Drive Retention</h2>
+        <p class="section-subtitle">Knowledge that sticks comes from teaching methods rooted in science. Here's how we make learning unforgettable.</p>
+
+        <div style="margin-top: 3rem;">
+          <div class="benefit-box animate-in animate-delay-1">
+            <h4>🔄 Spaced Repetition Through Context</h4>
+            <p>Concepts are revisited across different contexts. "5" is learned through five fingers, five stars, five-step problems, five objects. Each encounter strengthens neural pathways.</p>
+          </div>
+
+          <div class="benefit-box animate-in animate-delay-2">
+            <h4>🎨 Multi-Sensory Integration</h4>
+            <p>Young brains learn best through multiple senses simultaneously. Visual, auditory, kinesthetic, tactile—all engaged at once. Building patterns, walking them, drawing them, discussing them.</p>
+          </div>
+
+          <div class="benefit-box animate-in animate-delay-3">
+            <h4>🧩 Problem-Based Learning</h4>
+            <p>Active problem-solving beats passive reception. When a child figures out that moving three blocks creates a different total, they've engaged their brain deeply. This creates far stronger memory encoding.</p>
+          </div>
+
+          <div class="benefit-box animate-in animate-delay-1">
+            <h4>💬 Dialogue & Discussion</h4>
+            <p>Rich dialogue where children explain their thinking, hear other perspectives, and justify reasoning. Verbal processing cements understanding. Teaching others is one of the most powerful learning techniques.</p>
+          </div>
+
+          <div class="benefit-box animate-in animate-delay-2">
+            <h4>🎯 Intentional Scaffolding</h4>
+            <p>Systematic progression from concrete to representational to abstract. Physical objects first, then pictures, then symbols. This respects development while pushing capabilities forward.</p>
+          </div>
+
+          <div class="benefit-box animate-in animate-delay-3">
+            <h4>🌟 Genuine Engagement & Joy</h4>
+            <p>The brain releases more dopamine—the retention chemical—when learning is joyful. At ASID, children are delighted by discovery. They love the challenge. This emotional engagement makes learning stick for life.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Age Programs -->
+    <section id="programs">
+      <div class="section-container">
+        <h2 class="section-title gradient-text">Programs by Age</h2>
+        <p class="section-subtitle">Each program is carefully designed to meet children where they are developmentally, while challenging them to grow intellectually.</p>
+
+        <div class="grid-3">
+          <div class="glass-card animate-in animate-delay-1">
+            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: #00d4ff;">Ages 2.5–3.5</h3>
+            <p style="font-weight: 600; color: #00ff88; margin-bottom: 1.5rem;">Sensory Foundations & Motor Excellence</p>
+            <ul style="list-style: none; color: rgba(255, 255, 255, 0.8); font-size: 0.95rem;">
+              <li style="margin-bottom: 0.75rem;">• Advanced sensory discrimination</li>
+              <li style="margin-bottom: 0.75rem;">• Gross and fine motor development</li>
+              <li style="margin-bottom: 0.75rem;">• Early number concepts</li>
+              <li style="margin-bottom: 0.75rem;">• Language enrichment</li>
+              <li style="margin-bottom: 0.75rem;">• Problem-solving exploration</li>
+            </ul>
+          </div>
+
+          <div class="glass-card animate-in animate-delay-2">
+            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: #00d4ff;">Ages 3.5–5</h3>
+            <p style="font-weight: 600; color: #00ff88; margin-bottom: 1.5rem;">Accelerated Academic Foundations</p>
+            <ul style="list-style: none; color: rgba(255, 255, 255, 0.8); font-size: 0.95rem;">
+              <li style="margin-bottom: 0.75rem;">• Number operations & reasoning</li>
+              <li style="margin-bottom: 0.75rem;">• Pre-reading & phonics mastery</li>
+              <li style="margin-bottom: 0.75rem;">• Scientific thinking</li>
+              <li style="margin-bottom: 0.75rem;">• Advanced problem-solving</li>
+              <li style="margin-bottom: 0.75rem;">• Creative expression</li>
+            </ul>
+          </div>
+
+          <div class="glass-card animate-in animate-delay-3">
+            <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: #00d4ff;">Ages 5–6</h3>
+            <p style="font-weight: 600; color: #00ff88; margin-bottom: 1.5rem;">Kindergarten Excellence Prep</p>
+            <ul style="list-style: none; color: rgba(255, 255, 255, 0.8); font-size: 0.95rem;">
+              <li style="margin-bottom: 0.75rem;">• Advanced reading & writing</li>
+              <li style="margin-bottom: 0.75rem;">• Multi-digit mathematics</li>
+              <li style="margin-bottom: 0.75rem;">• Scientific method & inquiry</li>
+              <li style="margin-bottom: 0.75rem;">• Complex problem-solving projects</li>
+              <li style="margin-bottom: 0.75rem;">• Social-emotional intelligence</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="section-container">
+        <h2 class="section-title gradient-text">About Aunty Saunta</h2>
+
+        <div class="glass-card animate-in animate-delay-1" style="margin-top: 2rem;">
+          <div style="font-size: 4rem; margin-bottom: 1.5rem;">👩‍🏫</div>
+          <h3 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1.5rem; color: #00ff88;">Professional Expertise. Personal Commitment.</h3>
+          
+          <p style="color: rgba(255, 255, 255, 0.85); line-height: 1.8; margin-bottom: 1.5rem;">
+            Aunty Saunta brings together professional credentials in early childhood education, two decades of hands-on child development experience, and the rare credibility of having raised seven highly successful, well-adjusted adults.
+          </p>
+
+          <p style="color: rgba(255, 255, 255, 0.85); line-height: 1.8; margin-bottom: 1.5rem;">
+            Her approach is grounded in both scientific research and real-world parenting success. Every methodology has been proven not just in theory, but in practice across the full arc of human development.
+          </p>
+
+          <p style="color: rgba(255, 255, 255, 0.85); line-height: 1.8;">
+            ASID exists because she believes other children deserve what her own children received: advanced intellectual nourishment, authentic care, and an environment where potential isn't just acknowledged—it's unlocked.
+          </p>
+
+          <div style="margin-top: 2.5rem; padding-top: 2.5rem; border-top: 1px solid rgba(255, 255, 255, 0.1); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+            <div>
+              <p style="font-size: 0.9rem; color: #00d4ff; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">Core Value</p>
+              <p style="font-weight: 700; color: #00ff88;">Intellectual Excellence</p>
+              <p style="font-size: 0.85rem; color: rgba(255, 255, 255, 0.6); margin-top: 0.5rem;">Never settle for ordinary learning</p>
+            </div>
+            <div>
+              <p style="font-size: 0.9rem; color: #00d4ff; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">Core Value</p>
+              <p style="font-weight: 700; color: #00ff88;">Authentic Care</p>
+              <p style="font-size: 0.85rem; color: rgba(255, 255, 255, 0.6); margin-top: 0.5rem;">Every child is invested in & cherished</p>
+            </div>
+            <div>
+              <p style="font-size: 0.9rem; color: #00d4ff; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">Core Value</p>
+              <p style="font-weight: 700; color: #00ff88;">Proven Methods</p>
+              <p style="font-size: 0.85rem; color: rgba(255, 255, 255, 0.6); margin-top: 0.5rem;">Evidence-based & effective</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-container">
+        <h2 class="section-title gradient-text">Start Your Child's Journey</h2>
+        <p class="section-subtitle">Ready to unlock your child's intellectual potential? Let's connect.</p>
+
+        <div class="contact-info animate-in animate-delay-1">
+          <div class="glass-card" style="padding: 2rem;">
+            <div class="contact-icon">📞</div>
+            <p class="contact-label">Phone</p>
+            <p id="contact-phone" class="contact-value">[Phone to confirm]</p>
+          </div>
+
+          <div class="glass-card" style="padding: 2rem;">
+            <div class="contact-icon">✉️</div>
+            <p class="contact-label">Email</p>
+            <p id="contact-email" class="contact-value">[Email to confirm]</p>
+          </div>
+
+          <div class="glass-card" style="padding: 2rem;">
+            <div class="contact-icon">📍</div>
+            <p class="contact-label">Location</p>
+            <p id="contact-address" class="contact-value">Wollongong, NSW</p>
+          </div>
+        </div>
+
+        <div class="glass-card animate-in animate-delay-2" style="margin-top: 3rem; text-align: center;">
+          <h3 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: #00ff88;">Schedule Your Discovery Visit</h3>
+          <p style="color: rgba(255, 255, 255, 0.85); margin-bottom: 2rem; line-height: 1.8;">
+            Meet Aunty Saunta, experience our advanced learning environment, and discover how ASID unlocks your child's extraordinary intellectual potential.
+          </p>
+          <button class="glow-button glow-button-alt" onclick="alert('Discovery visit booking coming soon! Contact us directly for more information.')">Book Your Visit Today</button>
+        </div>
+
+        <p style="text-align: center; margin-top: 2rem; color: rgba(255, 255, 255, 0.5); font-size: 0.9rem;">
+          Serving Wollongong and surrounding areas: Thirroul • Austinvilla • Corrimal • Keiraville • Figtree • Dapto
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p style="font-size: 0.9rem;">© 2024 Aunty Saunta's Intellectual Development. All rights reserved.</p>
+      <p style="font-size: 0.85rem; margin-top: 1rem;">Advanced Curriculum • Authentic Care • Extraordinary Results</p>
+    </footer>
+  </div>
+
+  <script>
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    // Element SDK Configuration
+    if (window.elementSdk) {
+      const defaultConfig = {
+        business_name: "Aunty Saunta's Intellectual Development",
+        tagline: "Where Young Minds Flourish",
+        phone: "[Phone number to be confirmed]",
+        email: "[Email to be confirmed]",
+        address: "Wollongong, NSW, Australia"
+      };
+
+      let config = { ...defaultConfig };
+
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (newConfig) => {
+          config = newConfig;
+          
+          document.getElementById('contact-phone').textContent = config.phone || defaultConfig.phone;
+          document.getElementById('contact-email').textContent = config.email || defaultConfig.email;
+          document.getElementById('contact-address').textContent = config.address || defaultConfig.address;
+        },
+        mapToCapabilities: (config) => ({
+          recolorables: [],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ['business_name', config.business_name || defaultConfig.business_name],
+          ['tagline', config.tagline || defaultConfig.tagline],
+          ['phone', config.phone || defaultConfig.phone],
+          ['email', config.email || defaultConfig.email],
+          ['address', config.address || defaultConfig.address]
+        ])
+      });
+    }
+  </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9cf993e11580cb9f',t:'MTc3MTM3NjMyMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
